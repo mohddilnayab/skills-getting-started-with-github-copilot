@@ -12,7 +12,7 @@ A super simple FastAPI application that allows students to view and sign up for 
 1. Install the dependencies:
 
    ```
-   pip install fastapi uvicorn
+   pip install -r requirements.txt
    ```
 
 2. Run the application:
@@ -27,10 +27,10 @@ A super simple FastAPI application that allows students to view and sign up for 
 
 ## Running Tests
 
-Install the development dependencies and run the backend tests from the repository root:
+Install the dependencies and run the backend tests from the repository root:
 
 ```bash
-pip install -r requirements-dev.txt
+pip install -r requirements.txt
 pytest
 ```
 
